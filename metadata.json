@@ -1,0 +1,7 @@
+{
+  "name": "Simple Personal Site",
+  "description": "A beautifully polished, minimalist modern personal profile page with smooth entrance transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
